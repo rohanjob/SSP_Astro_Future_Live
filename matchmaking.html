@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free Kundli Matching (Gun Milan) for marriage compatibility. Check 36 Gunas, Mangal Dosha, Nadi Dosha.">
+  <title>Kundli Matching - SSP Astro Future Live</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo"><div class="logo-icon">🔮</div><div class="logo-text">SSP Astro Future<span>★ LIVE ★</span></div></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li><li><a href="horoscope.html">Horoscope</a></li><li><a href="kundli.html">Kundli</a></li><li><a href="matchmaking.html" class="active">Match Making</a></li><li><a href="panchang.html">Panchang</a></li><li><a href="shop.html">Shop</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="consult.html" class="btn-consult">Consult Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>💑 Kundli Matching / Gun Milan</h1>
+    <p>Check compatibility for marriage with our comprehensive Ashta Koota matching system. Free and accurate!</p>
+  </div>
+
+  <section>
+    <div class="container">
+      <form id="matchForm">
+        <div class="matchmaking-wrapper animate-on-scroll">
+          <div class="match-section">
+            <h3>👤 Boy's Details</h3>
+            <div class="form-group"><label>Full Name</label><input type="text" name="boy_name" placeholder="Boy's name" required></div>
+            <div class="form-group"><label>Date of Birth</label><input type="date" name="boy_dob" required></div>
+            <div class="form-group"><label>Time of Birth</label><input type="time" name="boy_tob" required></div>
+            <div class="form-group"><label>Place of Birth</label><input type="text" name="boy_pob" placeholder="City, State" required></div>
+          </div>
+          <div class="match-section">
+            <h3>👤 Girl's Details</h3>
+            <div class="form-group"><label>Full Name</label><input type="text" name="girl_name" placeholder="Girl's name" required></div>
+            <div class="form-group"><label>Date of Birth</label><input type="date" name="girl_dob" required></div>
+            <div class="form-group"><label>Time of Birth</label><input type="time" name="girl_tob" required></div>
+            <div class="form-group"><label>Place of Birth</label><input type="text" name="girl_pob" placeholder="City, State" required></div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:30px;">
+          <button type="submit" class="btn btn-primary" style="font-size:1.1rem;padding:16px 48px;">💑 Check Compatibility</button>
+        </div>
+      </form>
+      <div id="matchResult" style="display:none;"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-header animate-on-scroll"><h2>📋 How Gun Milan Works</h2><p>The ancient Ashta Koota system evaluates 8 aspects of compatibility</p><div class="section-divider"></div></div>
+      <div class="services-grid animate-on-scroll">
+        <div class="service-card"><div class="service-icon">1️⃣</div><h3>Varna (1 Point)</h3><p>Spiritual compatibility and ego levels between the couple.</p></div>
+        <div class="service-card"><div class="service-icon">2️⃣</div><h3>Vashya (2 Points)</h3><p>Mutual attraction and dominance balance in the relationship.</p></div>
+        <div class="service-card"><div class="service-icon">3️⃣</div><h3>Tara (3 Points)</h3><p>Birth star compatibility indicating health and well-being.</p></div>
+        <div class="service-card"><div class="service-icon">4️⃣</div><h3>Yoni (4 Points)</h3><p>Physical and intimate compatibility between partners.</p></div>
+        <div class="service-card"><div class="service-icon">5️⃣</div><h3>Graha Maitri (5 Points)</h3><p>Mental compatibility and intellectual bonding.</p></div>
+        <div class="service-card"><div class="service-icon">6️⃣</div><h3>Gana (6 Points)</h3><p>Temperament matching — Deva, Manushya, or Rakshasa.</p></div>
+        <div class="service-card"><div class="service-icon">7️⃣</div><h3>Bhakoot (7 Points)</h3><p>Emotional compatibility and family welfare.</p></div>
+        <div class="service-card"><div class="service-icon">8️⃣</div><h3>Nadi (8 Points)</h3><p>Health of progeny. Most important koota in the system.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>© 2026 SSP Astro Future Live.</p><p>Made with 🪔 by SSP Tech</p></div></div></footer>
+  <button class="scroll-top" id="scrollTop">↑</button>
+  <div class="whatsapp-float"><div class="chatbot-popup" id="chatbotPopup"><div class="chatbot-header"><div class="bot-avatar">🔮</div><div><div class="bot-name">SSP Astro Bot</div><div class="bot-status">● Online</div></div><button class="close-chat" id="closeChat">✕</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">🙏 Need help with matchmaking?<span class="time">Now</span></div></div><div class="quick-replies" id="quickReplies"><button class="quick-reply" data-msg="Match Making">💑 Match</button><button class="quick-reply" data-msg="Talk to Astrologer">🧑‍💻 Consult</button></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Type a message..."><button id="sendChat">➤</button></div></div><button class="whatsapp-btn" id="whatsappBtn"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><div class="pulse-ring"></div></button></div>
+  <script src="app.js"></script>
+</body>
+</html>

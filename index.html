@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SSP Astro Future Live - Your premium destination for Vedic astrology, daily horoscopes, Kundli, matchmaking, and expert astrologer consultations.">
+  <title>SSP Astro Future Live | Premium Vedic Astrology & Horoscope</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🔮</div>
+        <div class="logo-text">SSP Astro Future<span>★ LIVE ★</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="horoscope.html">Horoscope</a></li>
+        <li><a href="kundli.html">Kundli</a></li>
+        <li><a href="matchmaking.html">Match Making</a></li>
+        <li><a href="panchang.html">Panchang</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="consult.html" class="btn-consult">Consult Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Unlock Your Cosmic Destiny</h1>
+      <p>Experience the ancient wisdom of Vedic Astrology powered by modern technology. Get personalized horoscopes, birth charts, and expert consultations.</p>
+      <div class="hero-cta">
+        <a href="horoscope.html" class="btn btn-primary">🌟 Today's Horoscope</a>
+        <a href="kundli.html" class="btn btn-outline">📜 Free Kundli</a>
+        <a href="consult.html" class="btn btn-glass">🧑‍💻 Talk to Astrologer</a>
+      </div>
+    </div>
+    <!-- Floating Stars -->
+    <div class="stars-bg" id="starsBg"></div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="container">
+    <div class="stats-bar animate-on-scroll">
+      <div class="stat-item">
+        <div class="stat-number" data-count="50000">0</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="120">0</div>
+        <div class="stat-label">Expert Astrologers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="500000">0</div>
+        <div class="stat-label">Predictions Made</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="15">0</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DAILY HOROSCOPE ===== -->
+  <section id="horoscope">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>✨ Daily Horoscope</h2>
+        <p>Select your zodiac sign and discover what the stars have in store for you today</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="zodiac-grid animate-on-scroll" id="zodiacGrid">
+        <!-- Zodiac cards injected by JS -->
+      </div>
+      <div class="horoscope-display" id="horoscopeDisplay" style="display:none;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
+          <span id="selectedSignIcon" style="font-size:3rem;"></span>
+          <div>
+            <h3 id="selectedSignName"></h3>
+            <span id="selectedSignDates" style="color:var(--text-muted);font-size:0.9rem;"></span>
+          </div>
+        </div>
+        <div class="horoscope-tabs">
+          <button class="horoscope-tab active" data-period="daily">Daily</button>
+          <button class="horoscope-tab" data-period="weekly">Weekly</button>
+          <button class="horoscope-tab" data-period="monthly">Monthly</button>
+          <button class="horoscope-tab" data-period="yearly">Yearly 2026</button>
+        </div>
+        <div id="horoscopeContent" style="margin-top:24px;">
+          <p id="horoscopeText"></p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:20px;" id="horoscopeDetails"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>🪔 Our Services</h2>
+        <p>Comprehensive astrology services rooted in ancient Vedic traditions</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="services-grid animate-on-scroll">
+        <div class="service-card">
+          <div class="service-icon">📜</div>
+          <h3>Kundli / Birth Chart</h3>
+          <p>Generate detailed birth charts with planetary positions, dashas, and yogas for comprehensive life analysis.</p>
+          <a href="kundli.html" class="btn btn-sm btn-outline">Generate Free Kundli</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💑</div>
+          <h3>Kundli Matching</h3>
+          <p>Gun Milan and compatibility analysis for marriage. Check Mangal Dosha, Nadi Dosha and all 36 gunas.</p>
+          <a href="matchmaking.html" class="btn btn-sm btn-outline">Match Horoscopes</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🧑‍💻</div>
+          <h3>Live Consultation</h3>
+          <p>Talk to verified expert astrologers via call or chat. Get instant answers to your life questions.</p>
+          <a href="consult.html" class="btn btn-sm btn-primary">Consult Now</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔢</div>
+          <h3>Numerology</h3>
+          <p>Discover the power of numbers. Name correction, lucky numbers, and life path analysis based on Vedic numerology.</p>
+          <a href="#" class="btn btn-sm btn-outline">Calculate Now</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Vastu Shastra</h3>
+          <p>Scientific Vastu consultancy for home, office, and commercial spaces. Corporate Vastu and Logo Shastra.</p>
+          <a href="#" class="btn btn-sm btn-outline">Get Consultation</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💎</div>
+          <h3>Gemstone Recommendation</h3>
+          <p>Certified gemstones with lab reports. Ruby, Emerald, Blue Sapphire, Pearl, Coral, and more.</p>
+          <a href="shop.html" class="btn btn-sm btn-outline">View Gemstones</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🕉️</div>
+          <h3>Vedic Remedies & Yagya</h3>
+          <p>Powerful Vedic mantras, yagya services, and personalized remedies for planetary afflictions.</p>
+          <a href="#" class="btn btn-sm btn-outline">Explore Remedies</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🃏</div>
+          <h3>Tarot Reading</h3>
+          <p>Get insightful tarot card readings from experienced readers. Love, career, health and spiritual guidance.</p>
+          <a href="consult.html" class="btn btn-sm btn-outline">Book Reading</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERT ASTROLOGERS ===== -->
+  <section id="astrologers">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>🧑‍🏫 Top Expert Astrologers</h2>
+        <p>Connect with India's most trusted Vedic astrologers for personalized guidance</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="astrologer-grid animate-on-scroll" id="astrologerGrid">
+        <!-- Injected by JS -->
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="consult.html" class="btn btn-primary">View All Astrologers →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>🌟 What Our Clients Say</h2>
+        <p>Thousands of happy clients trust SSP Astro Future Live for their astrological needs</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="testimonials-container animate-on-scroll" id="testimonialsContainer">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED BLOG ===== -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>📚 Latest from Blog</h2>
+        <p>Discover insights, predictions, and ancient wisdom from our expert astrologers</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="blog-grid animate-on-scroll" id="blogGrid">
+        <!-- Injected by JS -->
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="blog.html" class="btn btn-outline">Read All Articles →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">🔮 SSP Astro Future Live</div>
+          <p>Your trusted destination for Vedic astrology, daily horoscopes, Kundli generation, matchmaking, and expert astrologer consultations. Powered by ancient wisdom and modern technology.</p>
+          <div class="footer-social">
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="YouTube">▶️</a>
+            <a href="#" title="Instagram">📸</a>
+            <a href="#" title="Twitter">🐦</a>
+          </div>
+        </div>
+        <div>
+          <h4>Astrology</h4>
+          <ul>
+            <li><a href="horoscope.html">Daily Horoscope</a></li>
+            <li><a href="kundli.html">Free Kundli</a></li>
+            <li><a href="matchmaking.html">Kundli Matching</a></li>
+            <li><a href="panchang.html">Today's Panchang</a></li>
+            <li><a href="#">Numerology</a></li>
+            <li><a href="#">Lal Kitab</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="consult.html">Talk to Astrologer</a></li>
+            <li><a href="shop.html">Gemstones</a></li>
+            <li><a href="#">Yantras</a></li>
+            <li><a href="#">Rudraksha</a></li>
+            <li><a href="#">Vastu Consultation</a></li>
+            <li><a href="#">Career Counselling</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SSP Astro Future Live. All rights reserved.</p>
+        <p>Made with 🪔 by SSP Tech</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <!-- ===== WHATSAPP CHATBOT ===== -->
+  <div class="whatsapp-float">
+    <div class="chatbot-popup" id="chatbotPopup">
+      <div class="chatbot-header">
+        <div class="bot-avatar">🔮</div>
+        <div>
+          <div class="bot-name">SSP Astro Bot</div>
+          <div class="bot-status">● Online | Powered by WhatsApp</div>
+        </div>
+        <button class="close-chat" id="closeChat">✕</button>
+      </div>
+      <div class="chatbot-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          🙏 Namaste! Welcome to <strong>SSP Astro Future Live</strong>. I'm your astrology assistant. How can I help you today?
+          <span class="time">Just now</span>
+        </div>
+      </div>
+      <div class="quick-replies" id="quickReplies">
+        <button class="quick-reply" data-msg="Daily Horoscope">🌟 Horoscope</button>
+        <button class="quick-reply" data-msg="Free Kundli">📜 Kundli</button>
+        <button class="quick-reply" data-msg="Talk to Astrologer">🧑‍💻 Consult</button>
+        <button class="quick-reply" data-msg="Match Making">💑 Match</button>
+        <button class="quick-reply" data-msg="Gemstones">💎 Gems</button>
+      </div>
+      <div class="chatbot-input">
+        <input type="text" id="chatInput" placeholder="Type a message..." autocomplete="off">
+        <button id="sendChat" aria-label="Send message">➤</button>
+      </div>
+    </div>
+    <button class="whatsapp-btn" id="whatsappBtn" aria-label="Open chat">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <div class="pulse-ring"></div>
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
